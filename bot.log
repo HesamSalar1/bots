@@ -1,0 +1,26 @@
+2025-06-10 22:25:15,517 - __main__ - INFO - 🚀 ربات هوشمند در حال راه‌اندازی...
+2025-06-10 22:25:17,421 - pyrogram.session.auth - INFO - Start creating a new auth key on DC2
+2025-06-10 22:25:17,421 - pyrogram.connection.connection - INFO - Connecting...
+2025-06-10 22:25:17,539 - pyrogram.connection.connection - INFO - Connected! Production DC2 - IPv4
+2025-06-10 22:25:19,100 - pyrogram.session.auth - INFO - Done auth key exchange: DhGenOk
+2025-06-10 22:25:19,103 - pyrogram.connection.connection - INFO - Disconnected
+2025-06-10 22:25:19,140 - pyrogram.connection.connection - INFO - Connecting...
+2025-06-10 22:25:19,258 - pyrogram.connection.connection - INFO - Connected! Production DC2 - IPv4
+2025-06-10 22:25:19,261 - pyrogram.session.session - INFO - NetworkTask started
+2025-06-10 22:25:19,786 - pyrogram.session.session - INFO - Session initialized: Layer 158
+2025-06-10 22:25:19,786 - pyrogram.session.session - INFO - Device: CPython 3.11.10 - Pyrogram 2.0.106
+2025-06-10 22:25:19,787 - pyrogram.session.session - INFO - System: Linux 6.2.16 (en)
+2025-06-10 22:25:19,787 - pyrogram.session.session - INFO - Session started
+2025-06-10 22:25:19,792 - pyrogram.session.session - INFO - PingTask started
+2025-06-10 23:53:16,160 - pyrogram.session.session - INFO - NetworkTask stopped
+2025-06-10 23:53:16,160 - pyrogram.session.session - INFO - PingTask stopped
+2025-06-10 23:53:16,161 - pyrogram.connection.connection - INFO - Disconnected
+2025-06-10 23:53:16,161 - pyrogram.session.session - INFO - Session stopped
+2025-06-10 23:53:16,162 - pyrogram.connection.connection - INFO - Connecting...
+2025-06-10 23:53:16,279 - pyrogram.connection.connection - INFO - Connected! Production DC2 - IPv4
+2025-06-10 23:53:16,279 - pyrogram.session.session - INFO - NetworkTask started
+2025-06-10 23:53:16,816 - pyrogram.session.session - INFO - Session initialized: Layer 158
+2025-06-10 23:53:16,816 - pyrogram.session.session - INFO - Device: CPython 3.11.10 - Pyrogram 2.0.106
+2025-06-10 23:53:16,817 - pyrogram.session.session - INFO - System: Linux 6.2.16 (en)
+2025-06-10 23:53:16,817 - pyrogram.session.session - INFO - Session started
+2025-06-10 23:53:16,817 - pyrogram.session.session - INFO - PingTask started
