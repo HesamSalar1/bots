@@ -1,6 +1,20 @@
-node_modules
-dist
-.DS_Store
-server/public
-vite.config.ts.*
-*.tar.gz
+# Telegram session file
+*.session
+*.session-journal
+
+# Configuration files
+config.ini
+
+# Database file
+*.db
+*.db-journal
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test artifacts
+.pytest_cache/
+test_userbot.db

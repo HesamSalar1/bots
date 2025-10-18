@@ -1,0 +1,9 @@
+telethon
+pillow
+imagehash
+apscheduler
+asyncio
+python-dotenv
+aiosqlite
+pytest
+pytest-asyncio
