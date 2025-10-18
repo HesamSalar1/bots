@@ -1,0 +1,13 @@
+[telegram]
+api_id = YOUR_API_ID
+api_hash = YOUR_API_HASH
+session_name = userbot
+
+[bot_settings]
+target_bot_id = 123456789
+autoguess_delay = 5
+text_filter_regex = .*
+similarity_threshold = 95
+autoguess = on
+target_bot_username = SomeBotUsername
+database_path = userbot.db
